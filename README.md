@@ -18,9 +18,12 @@ algorithmic solutions, in line with the assignment requirements.
 
 | Name | Student ID | Role |
 | --- | --- | --- |
-| TODO | TODO | Problem 1 — Greedy |
-| TODO | TODO | Problem 2 — Backtracking |
-| TODO | TODO | Problem 3 — Heuristic |
+| TODO | TODO | Problem 1 — Greedy (Implementation) |
+| TODO | TODO | Problem 1 — Greedy (Documentation) |
+| TODO | TODO | Problem 2 — Backtracking (Implementation) |
+| TODO | TODO | Problem 2 — Backtracking (Documentation) |
+| TODO | TODO | Problem 3 — Heuristic (Implementation) |
+| TODO | TODO | Problem 3 — Heuristic (Documentation) |
 
 ## How to Run
 
