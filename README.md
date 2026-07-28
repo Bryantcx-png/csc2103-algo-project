@@ -18,12 +18,12 @@ algorithmic solutions, in line with the assignment requirements.
 
 | Name | Student ID | Role |
 | --- | --- | --- |
-| TODO | TODO | Problem 1 — Greedy (Implementation) |
-| TODO | TODO | Problem 1 — Greedy (Documentation) |
-| TODO | TODO | Problem 2 — Backtracking (Implementation) |
-| TODO | TODO | Problem 2 — Backtracking (Documentation) |
-| TODO | TODO | Problem 3 — Heuristic (Implementation) |
-| TODO | TODO | Problem 3 — Heuristic (Documentation) |
+| Bryan Tan Chun Xing | 23049174 | Problem 1 — Greedy (Implementation) |
+| Teh Jia Yi | 23093156 | Problem 1 — Greedy (Documentation) |
+| Chin Yoong Khang | 23093073 | Problem 2 — Backtracking (Implementation) |
+| Jaedyn Hong Zi Xuan | 23100522 | Problem 2 — Backtracking (Documentation) |
+| Wong Ming Ze | 23098833 | Problem 3 — Heuristic (Implementation) |
+| Tan Ting Sam | 23028582 | Problem 3 — Heuristic (Documentation) |
 
 ## How to Run
 
