@@ -1,0 +1,9 @@
+# Sample inputs for problem1_huffman.py
+#
+# Each non-comment line is a sample text string to enter when the program
+# prompts "Enter the text to encode:". Fill in with real test cases once
+# the algorithm is implemented.
+
+# TODO: add sample input 1 (e.g. a short repeated-character string)
+# TODO: add sample input 2 (e.g. a sentence with varied letter frequencies)
+# TODO: add sample input 3 (edge case, e.g. a single repeated character)
