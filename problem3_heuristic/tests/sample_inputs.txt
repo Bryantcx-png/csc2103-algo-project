@@ -1,11 +1,10 @@
 # Sample inputs for problem3_tsp_heuristic.py
 #
-# Each non-comment line is a set of city coordinates to enter when the
-# program prompts "Enter city coordinates as 'x1,y1 x2,y2 ...':". Fill in
-# with real test cases once the algorithm is implemented.
-#
 # Format: x1,y1 x2,y2 x3,y3 ...
 
-# TODO: add sample input 1 (e.g. a small set of 4-5 cities)
-# TODO: add sample input 2 (e.g. a larger set of 8-10 cities)
-# TODO: add sample input 3 (edge case, e.g. only 2 cities)
+0,0 2,3 5,4 6,1 8,8
+1,1 3,7 9,2 4,4 6,9 2,5 8,8 0,6 7,1 5,5
+1,1 4,4
+
+# Edge case (invalid input recovery): entering "abc" first triggers a
+# re-prompt; the program then accepts: 0,0 2,3 5,4

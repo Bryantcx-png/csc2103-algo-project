@@ -1,9 +1,8 @@
 # Sample inputs for problem2_nqueens.py
 #
 # Each non-comment line is a board size N to enter when the program prompts
-# "Enter the board size N:". Fill in with real test cases once the
-# algorithm is implemented.
+# "Enter the board size N:".
 
-# TODO: add sample input 1 (e.g. N = 4, small case with known solutions)
-# TODO: add sample input 2 (e.g. N = 8, classic case)
-# TODO: add sample input 3 (edge case, e.g. N = 1 or N = 2/3 with no solution)
+1
+4
+8
