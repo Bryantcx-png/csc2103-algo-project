@@ -1,3 +1,1 @@
-GitHub repository link (placeholder — replace with the actual maintained repo URL before submission):
-
-TODO: https://github.com/<org-or-user>/<repo-name>
+https://github.com/Bryantcx-png/csc2103-algo-project
