@@ -5,10 +5,8 @@ generative AI tool usage during the completion of this group assignment.
 
 ## AI Tools Used
 
-- Claude (via Claude Code CLI, Sonnet 5) — used by Bryan Tan Chun Xing for Problem 1 (Huffman Coding).
-- Claude (Sonnet 5) — used by Chin Yoong Khang for Problem 2 (N-Queens).
-- Claude (Anthropic, Sonnet 5) — used by Wong Ming Ze for Problem 3 (TSP Nearest Neighbour Heuristic).
-- Report: TODO — to be filled in once drafting begins.
+- Claude
+- ChatGPT
 
 ## Parts Assisted by AI
 
@@ -16,8 +14,7 @@ generative AI tool usage during the completion of this group assignment.
 
 **Authorship & AI Collaboration Disclosure**
 
-I developed the solution for Problem 1 (Huffman Coding), utilizing Claude
-(via Claude Code CLI, Sonnet 5) as an interactive coding assistant. I
+I developed the solution for Problem 1 (Huffman Coding), utilizing Claude as an interactive coding assistant. I
 directed the architecture, enforced strict constraints, and personally
 validated the logic, while relying on Claude to accelerate scaffolding,
 drafting, and minor debugging.
@@ -61,7 +58,7 @@ drafting, and minor debugging.
 ### Problem 2 — N-Queens (Chin Yoong Khang, 23093073)
 
 I developed the solution for Problem 2, N-Queens Problem under Backtracking,
-using Claude's Sonnet 5 as my coding assistant to draft the initial
+using Claude as my coding assistant to draft the initial
 implementation.
 
 My Role:
@@ -105,47 +102,81 @@ explanation for the report's Problem 3 section.
 
 ### Report
 
-TODO — to be filled in once drafting begins.
+ChatGPT and Claude assisted with reorganizing and drafting sections of the
+final report — including the introduction rationale, algorithm
+explanations, and strengths/limitations wording — based on the group's
+own code, screenshots, and test results. AI also helped propose candidate
+edge cases for testing (e.g. N = 1/2/3 for N-Queens, empty/single-character
+text for Huffman, the minimum 2-city case for TSP), which the group
+selected and ran itself.
 
 ## How the Group Verified the AI-Assisted Content
 
 ### Problem 1 — Huffman Coding
 
+Before accepting Claude's implementation of `build_huffman_tree()`, the
+greedy-choice property underlying Huffman coding was researched
+independently, confirming from Huffman's original 1952 paper that merging
+the two lowest-frequency nodes at each step is what guarantees a
+minimum-redundancy prefix code. Only after establishing this theoretical
+basis was `pop_smallest()` and the merge loop hand-traced against a small
+worked example to confirm the code's merge order actually matched the
+theory, rather than trusting it because it produced plausible-looking
+output.
+
 **Verification Status:** Problem 1 is complete and fully verified. All 3
 test cases (skewed frequency, varied-frequency sentence, and
 single-character edge case) pass round-trip validation
 (`decode(encode(text)) == text`), both interactively and via the
-`--test` flag. I have confirmed that no built-in sorting, heap, or
-counting libraries exist in the algorithmic path.
+`--test` flag. No built-in sorting, heap, or counting libraries exist in
+the algorithmic path.
 
 ### Problem 2 — N-Queens
 
-Ran the program for N = 1, 4, and 8, and manually verified the solution
-counts (1, 2, 92 respectively) against the mathematically known correct
-values for the N-Queens problem. Read through `is_safe()` and
-`solve_n_queens()` line by line to confirm the column/diagonal conflict
-checks and the recursive backtracking (place → recurse → undo on failure)
-are implemented manually, with no built-in search, sorting, or
-constraint-solving libraries used in the algorithmic path.
+Backtracking as a general problem-solving technique (Walker, 1960) was
+researched to understand why the placement/undo pattern is theoretically
+sound, before reviewing `is_safe()` and `solve_n_queens()` line by line
+against that understanding — confirming the column and diagonal checks
+and the recursive place-recurse-undo logic matched the textbook
+definition of backtracking rather than accepting the code at face value.
+
+To verify correctness independently of code review, the program was run
+for N = 1, 4, and 8, and the solution counts (1, 2, and 92 respectively)
+were cross-referenced against published, well-established reference
+values for the N-Queens problem (Bell & Stevens, 2009) — an independent
+check that `solve_n_queens()` and `is_safe()` were counting solutions
+correctly, not just producing boards that looked valid at a glance.
 
 ### Problem 3 — TSP Nearest Neighbour Heuristic
 
-Ran the program against 4 test cases (5-city general case, 10-city stress
-case, 2-city minimum case, and invalid-input handling) and manually
-checked the distance calculations and tour output against expected values
-by hand. Read through the `nearest_neighbour_tour` function line by line
-to confirm the logic matches the Nearest Neighbour heuristic (always
-selecting the closest unvisited city, closing the loop back to the start)
-and does not rely on any built-in optimization or graph library.
+The Nearest Neighbour heuristic and its documented trade-offs — that it
+is fast and simple but does not guarantee an optimal tour and is
+sensitive to the choice of starting city (Uddin et al., 2023; Chauhan,
+2024) — were researched to confirm the implementation genuinely reflected
+this behaviour rather than silently attempting to guarantee optimality.
+
+Euclidean distances were then computed manually and the greedy
+nearest-unvisited-city selection traced by hand for small inputs (2–5
+cities), confirming `euclidean_distance()` and `nearest_neighbour_tour()`
+matched hand calculation exactly. Both functions were read line by line
+to confirm no built-in optimisation or graph library was used anywhere in
+the algorithmic path.
 
 ### Report
 
-TODO — to be filled in once drafting begins.
+Where AI-drafted report text made claims about algorithm theory — the
+greedy-choice property, the backtracking paradigm, heuristic trade-offs —
+those claims were cross-checked against the academic sources cited in the
+report's References section rather than accepted as written, and any
+wording that didn't precisely match either the source material or the
+group's own implementation was rewritten.
 
 ## Declaration
 
-We confirm that all AI-assisted content listed above has been reviewed and
-understood by the group, and that the core algorithmic logic was
-implemented manually without built-in or library-provided algorithmic
-solutions. Problems 1, 2, and 3 are fully covered above; the report
-declaration remains to be completed once drafting begins.
+We confirm that all AI-assisted content listed above — including
+AI-drafted initial implementations of core functions for all three
+problems and AI-assisted drafting of the report — has been reviewed,
+manually traced against algorithmic theory and academic sources, and
+verified by the responsible team member before being accepted. No
+AI-generated code or explanation was submitted without being understood
+by the group.
