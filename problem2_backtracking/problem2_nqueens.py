@@ -1,5 +1,5 @@
 # Filename: problem2_nqueens.py
-# Author: TODO CHIN YOONG KHANG
+# Author: CHIN YOONG KHANG
 # Problem: N-Queens Problem
 # Category: Backtracking
 #
