@@ -3,8 +3,6 @@
 # Problem: N-Queens Problem
 # Category: Backtracking
 #
-# TODO: implement manually, no built-in libraries
-#
 # What needs to be done:
 # - Prompt the user for the board size N (console input).
 # - Implement a backtracking search that places one queen per row:
